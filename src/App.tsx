@@ -1,9 +1,9 @@
-import { CoffeeOrderForm } from "./components/CoffeeOrderForm";
+import { TeamInviteForm } from "./components/TeamInviteForm";
 
 function App() {
   return (
     <>
-      <CoffeeOrderForm />
+      <TeamInviteForm />
     </>
   );
 }
