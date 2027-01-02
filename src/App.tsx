@@ -1,9 +1,9 @@
-import { NewsLetterForm } from "./components/NewsletterForm";
+import { EventForm } from "./components/EventForm";
 
 function App() {
   return (
     <>
-      <NewsLetterForm />
+      <EventForm />
     </>
   );
 }
